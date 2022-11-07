@@ -459,12 +459,12 @@ This command prepares an OpenShift installer-provisioned infrastructure (IPI) on
 
 | Flag                             | Description
 |:---------------------------------|:--------------------------------------------------------------------------------------------------------------------------|
-| `--cloud-entry` `<string>`       | the specific cloud configuration to use from the clouds.yaml (default `openstack`)
+| `--cloud-entry` `<string>`       | Specific cloud configuration to use from the clouds.yaml
 | `--dedicated-gateway`            | Whether a dedicated gateway node has to be deployed (default true)
 | `--gateway-instance` `<string>`  | Type of gateway instance machine (default `PnTAE.CPU_4_Memory_8192_Disk_50`)
-| `--gateways` `<int>`             | Number of dedicated gateways to deploy (default 1)
+| `--gateways` `<int>`             | Number of gateways to deploy (default 1)
 | `--infra-id` `<string>`          | OpenStack infra ID
-| `--ocp-metadata` `<string>`      | OCP metadata.json file (or directory containing it) to read OpenStack infra ID and region from
+| `--ocp-metadata` `<string>`      | OCP metadata.json file (or directory containing it) to read OpenStack infra ID and region from (takes precedence over the specific flags)
 | `--project-id` `<string>`        | OpenStack project ID
 | `--region` `<string>`            | OpenStack region
 

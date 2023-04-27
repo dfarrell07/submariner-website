@@ -1,7 +1,7 @@
 ---
 title: "Uninstalling Submariner"
 date: 2020-12-23T21:25:11+01:00
-weight: 50
+weight: 60
 ---
 
 Starting with Submariner 0.12, the recommended way to uninstall Submariner is via the [`subctl uninstall`](#automated-uninstall) command.

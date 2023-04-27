@@ -12,4 +12,5 @@ pre = "<b>2. </b>"
 * [Monitoring](monitoring)
 * [Troubleshooting](troubleshooting)
 * [Known Issues](known-issues)
+* [Updateing Submariner](update)
 * [Uninstalling Submariner](cleanup)
